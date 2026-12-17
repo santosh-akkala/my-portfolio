@@ -7,6 +7,16 @@ const navigationLinks = navigation
 const navigationList = navigation ? navigation.querySelector("ul") : null;
 const mobileNavigation = window.matchMedia("(max-width: 760px)");
 
+const themeToggle = document.querySelector("#theme-toggle");
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const isDark = document.documentElement.dataset.theme !== "dark";
+    document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+    themeToggle.textContent = isDark ? "Light mode" : "Dark mode";
+  });
+}
+
 if (navigation && navigationList) {
   const menuButton = document.createElement("button");
   menuButton.type = "button";

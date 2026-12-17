@@ -152,6 +152,29 @@ nav ul[hidden] {
   outline-offset: 3px;
 }
 
+.theme-toggle {
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.55rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid #a5b4fc;
+  outline-offset: 3px;
+}
+
 main {
   width: min(var(--content-width), calc(100% - 2rem));
   margin: 3rem auto;
@@ -626,6 +649,69 @@ section li::marker {
   color: #ffffff;
 }
 
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-background: #0c1720;
+  --color-surface: #172a36;
+  --color-text: #e7eef2;
+  --color-muted: #b0bec8;
+  --color-accent: #8bd9c7;
+  --color-accent-dark: #b1ecdd;
+  --color-border: #304550;
+  --shadow-card: 0 14px 36px rgba(0, 0, 0, 0.22);
+}
+
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(ellipse at 8% 12%, rgba(15, 118, 110, 0.14), transparent 34rem),
+    radial-gradient(ellipse at 92% 48%, rgba(72, 111, 153, 0.11), transparent 38rem),
+    #0c1720;
+}
+
+html[data-theme="dark"] header {
+  border-color: #263c48;
+  background: rgba(15, 31, 42, 0.96);
+}
+
+html[data-theme="dark"] nav a:hover,
+html[data-theme="dark"] nav a[aria-current="location"] {
+  background: #203a40;
+}
+
+html[data-theme="dark"] .theme-toggle,
+html[data-theme="dark"] .nav-toggle {
+  border-color: #3a515c;
+  background: #172a36;
+  color: #e7eef2;
+}
+
+html[data-theme="dark"] main > section:not(#home):not(#contact) {
+  background: linear-gradient(145deg, #172a36, #142530);
+}
+
+html[data-theme="dark"] #about > p + p {
+  border-color: #36534f;
+  background: #1d3539;
+}
+
+html[data-theme="dark"] #skills li,
+html[data-theme="dark"] #projects > article {
+  border-color: #344b57;
+  background: #1b303c;
+}
+
+html[data-theme="dark"] #projects > article > p:last-child a {
+  background: #25453f;
+  color: #b8efdf;
+}
+
+html[data-theme="dark"] #education > article::before {
+  border-color: #172a36;
+}
+
+html[data-theme="dark"] #education > article h3 {
+  color: #e7eef2;
+}
 
 article {
   margin-top: 1rem;
