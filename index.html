@@ -36,16 +36,17 @@
         </p>
         <p><a href="#projects">Explore my work</a>  <a href="#contact">Get in touch</a></p>
         <p class="resume-actions">
-          <a href="assets/resume.txt" target="_blank" rel="noopener noreferrer">View Resume</a>
-          <a href="assets/resume.txt" download="Santoshakkala-Resume.txt">Download Resume</a>
+          <a href="assets/Santosh_Resume.pdf" target="_blank" rel="noopener noreferrer">View Resume</a>
+          <a href="assets/Santosh_Resume.pdf" download="Santoshakkala-Resume.pdf">Download Resume</a>
         </p>
         <p>nandyal, india · Open to Software Engineering Internships, AI/ML Internships, Data Analytics Opportunities, Graduate Trainee Positions, and Entry-Level Full-Time Roles.</p>
       </div>
       <figure class="profile-photo">
-        <div class="profile-photo__placeholder" role="img" aria-label="Profile photo placeholder">
-          <span aria-hidden="true">Add your photo</span>
+        <div class="profile-photo__placeholder" aria-label="Profile photo of Santoshakkala">
+          <span aria-hidden="true">Profile photo unavailable</span>
+          <img class="profile-photo__image" src="assets/profile.jpg" alt="Profile photo of Santoshakkala" hidden>
         </div>
-        <figcaption>Replace with your profile photo</figcaption>
+        <figcaption>Profile photo</figcaption>
       </figure>
     </section>
 
@@ -126,5 +127,55 @@
     <p>&copy; <time id="current-year" datetime="2026">2026</time> Santoshakkala. All rights reserved.</p>
     <p><a href="#home">Back to top</a></p>
   </footer>
+
+  <section class="assistant" aria-label="Portfolio assistant">
+    <div
+      class="assistant-panel"
+      id="assistant-panel"
+      role="dialog"
+      aria-labelledby="assistant-heading"
+      aria-modal="false"
+      hidden
+    >
+      <div class="assistant-header">
+        <div>
+          <h2 id="assistant-heading">Portfolio assistant</h2>
+          <p>Ask me about Santoshakkala</p>
+        </div>
+        <button class="assistant-close" type="button" aria-label="Close assistant">×</button>
+      </div>
+      <div class="assistant-messages" id="assistant-messages" role="log" aria-live="polite">
+        <p class="assistant-message assistant-message--bot">
+          Hi! I can help you explore Santoshakkala’s skills, projects, education, and contact details.
+        </p>
+      </div>
+      <div class="assistant-prompts" aria-label="Suggested questions">
+        <button type="button">What skills does Santoshakkala have?</button>
+        <button type="button">How can I get in touch?</button>
+      </div>
+      <form class="assistant-form" id="assistant-form">
+        <label class="visually-hidden" for="assistant-input">Ask a question</label>
+        <input
+          id="assistant-input"
+          name="question"
+          type="text"
+          placeholder="Ask a question…"
+          autocomplete="off"
+          required
+        >
+        <button type="submit">Send</button>
+      </form>
+      <p class="assistant-note">Answers are based on information on this portfolio.</p>
+    </div>
+    <button
+      class="assistant-launcher"
+      id="assistant-launcher"
+      type="button"
+      aria-controls="assistant-panel"
+      aria-expanded="false"
+    >
+      <span aria-hidden="true">✦</span> Portfolio assistant
+    </button>
+  </section>
 </body>
 </html>
